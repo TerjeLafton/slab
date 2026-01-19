@@ -1,0 +1,13 @@
+.{
+    .name = .slab,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+        "src",
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "README.md",
+    },
+    .fingerprint = 0xc659b8b80d121979,
+}
